@@ -1,4 +1,4 @@
-# Final Exam
+# Final exam
  
 Exam ID: MHS-F26-X2L6P4H9
 
