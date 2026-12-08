@@ -1,4 +1,4 @@
-script started on 2026-12-08 01:34:46+00:00 [TERM="xterm" TTY="/dev/pts/0" COLUMNS="270" LINES="62"]
+Script started on 2026-12-08 01:34:46+00:00 [TERM="xterm" TTY="/dev/pts/0" COLUMNS="270" LINES="62"]
 [?2004h]0;matthewhansen-academy@webshell: ~/saved_files/final-exammatthewhansen-academy@webshell:~/saved_files/final-exam$ [7mpwd[27mpwd
 [?2004l
 /home/user/saved_files/final-exam
